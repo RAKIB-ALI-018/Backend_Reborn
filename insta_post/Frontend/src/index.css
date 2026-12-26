@@ -1,0 +1,151 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: system-ui, -apple-system, sans-serif;
+  background: #eef0f4;
+  color: #171a21;
+}
+
+.create-page {
+  min-height: calc(100vh - 56px);
+  display: grid;
+  place-items: center;
+  padding: 16px;
+}
+
+.create-card {
+  width: 100%;
+  max-width: 420px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding: 24px;
+  background: #fff;
+  border-radius: 14px;
+}
+
+.create-card h1 {
+  font-size: 1.4rem;
+}
+
+.drop-area {
+  position: relative;
+  display: grid;
+  place-items: center;
+  aspect-ratio: 1;
+  overflow: hidden;
+  border: 2px dashed #aab0bd;
+  border-radius: 10px;
+  color: #555d6e;
+  cursor: pointer;
+}
+
+.drop-area img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Hidden visually, but still reachable with the keyboard */
+.drop-area input {
+  position: absolute;
+  opacity: 0;
+  width: 1px;
+  height: 1px;
+}
+
+.create-card textarea {
+  width: 100%;
+  padding: 12px;
+  font: inherit;
+  border: 1px solid #cdd1da;
+  border-radius: 8px;
+  resize: vertical;
+}
+
+.create-card button {
+  padding: 12px;
+  font: inherit;
+  font-weight: 600;
+  color: #fff;
+  background: #3447d4;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.create-card button:disabled {
+  opacity: 0.6;
+  cursor: wait;
+}
+
+.drop-area:focus-within,
+.create-card textarea:focus-visible,
+.create-card button:focus-visible {
+  outline: 3px solid #8c98f0;
+  outline-offset: 2px;
+}
+
+.status {
+  min-height: 1.2em;
+  text-align: center;
+  font-size: 0.9rem;
+}
+
+.navbar {
+  height: 56px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 32px;
+  background: #fff;
+  border-bottom: 1px solid #dde0e7;
+}
+
+.navbar a {
+  color: #555d6e;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.navbar a.active {
+  color: #3447d4;
+}
+
+.feed {
+  max-width: 452px;
+  margin: 0 auto;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.post {
+  overflow: hidden;
+  background: #fff;
+  border-radius: 14px;
+}
+
+.post img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1;
+  object-fit: cover;
+}
+
+.post p {
+  padding: 12px 16px;
+  overflow-wrap: anywhere;
+}
+
+.feed-message {
+  padding: 40px 16px;
+  text-align: center;
+}
