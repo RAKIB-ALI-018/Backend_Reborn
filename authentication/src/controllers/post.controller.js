@@ -1,5 +1,3 @@
-const express = require("express")
-
 const jwt = require("jsonwebtoken")
 const postModel = require("../models/post.model")
 
@@ -7,7 +5,7 @@ async function createPost(req, res) {
     const token = req.cookies.token
 
     if (!token) {
-        return res.status(401).json({ message: "Please log in" })
+        return res.status(401).json({ message: "Please register" })
     }
 
     let decoded
